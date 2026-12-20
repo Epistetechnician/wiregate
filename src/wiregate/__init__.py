@@ -5,9 +5,9 @@ from .receipt import WireGateReceipt
 
 __all__ = [
     "WireGate",
+    "WireGateCallback",
     "WireGateConfig",
     "WireGateDecision",
-    "WireGateCallback",
     "WireGateReceipt",
 ]
 __version__ = "0.1.0"

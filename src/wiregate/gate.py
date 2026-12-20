@@ -1,8 +1,8 @@
 """Core 256-byte cross-family frozen-reference wire gate."""
 from __future__ import annotations
 
+from collections.abc import Callable, Iterable
 from dataclasses import dataclass
-from typing import Callable, Iterable
 
 import torch
 import torch.nn.functional as F
